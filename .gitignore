@@ -1,0 +1,61 @@
+# NetBeans / Java
+/build/
+/dist/
+/nbproject/private/
+/**/nbproject/private/
+/**/nbproject/genfiles.properties
+/**/nbproject/build-impl.xml
+
+# Compiled classes and jars
+*.class
+*.jar
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+// ...existing code...
+# NetBeans / Java
+/build/
+/dist/
+/nbproject/private/
+/**/nbproject/private/
+/**/nbproject/genfiles.properties
+/**/nbproject/build-impl.xml
+
+# Compiled classes and jars
+*.class
+*.jar
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Additional ignores (IDE, build tools, packages)
+# IDEs
+*.iml
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+.project
+.factorypath
+
+# Maven / Gradle
+/target/
+/.gradle/
+/build/
+
+# Distribution packages
+*.war
+*.ear
+
+# Node/npm
+node_modules/
+
+# Temporary / caches / backups
+*.cache
+*.tmp
+*.bak
